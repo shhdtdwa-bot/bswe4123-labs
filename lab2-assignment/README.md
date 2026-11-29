@@ -92,7 +92,7 @@
 
 
 
-I used PUT with an id chosen by the client , so a retry sends the same id.
+I used PUT with an id chosen by the  client, so a retry sends the same id.
 
 
 
@@ -102,7 +102,7 @@ I used PUT with an id chosen by the client , so a retry sends the same id.
 
 \- New id: it saves the booking and returns 201.
 
-\- Same id and same data:it returns the existing booking and returns 200.
+\- Same id and same  data: it returns the existing booking and returns 200.
 
 \- Same id but different data: it returns 409   because the id is already used.
 
@@ -110,5 +110,5 @@ I used PUT with an id chosen by the client , so a retry sends the same id.
 
 
 
-If the reply is lost and the app sends the same request again, the server returns the existing booking.
+If the reply is lost and the app sends the same request again, the server returns the existing booking , so no second booking is created.
 
